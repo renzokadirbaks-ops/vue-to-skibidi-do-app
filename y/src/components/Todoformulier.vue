@@ -6,6 +6,7 @@ const nieuweTaak = ref('')
 
 const emit = defineEmits(['taak-toevoegen'])
 
+
 function taakToevoegen() {
   if (nieuweTaak.value.trim() === '') {
     return
@@ -20,9 +21,11 @@ function taakToevoegen() {
   <form @submit.prevent="taakToevoegen" class="my-4">
     <input
       v-model="nieuweTaak"
+    
       placeholder="Nieuwe taak"
       class="border p-2"
     />
+    //koppelt inputveld aan reactief variabele
 
     <button class="ml-2 bg-blue-500 p-2 text-white">
       Toevoegen
