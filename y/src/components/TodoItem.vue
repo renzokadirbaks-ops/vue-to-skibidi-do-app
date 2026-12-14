@@ -3,11 +3,11 @@
 const { taak } = defineProps({
   taak: Object
 })
-//pakt gebeurtenissen van bovenliggend component
+// Pakt gegevens van een bovenliggend component
 
 const emit = defineEmits(['taak-voltooien', 'taak-verwijderen'])
+// Geeft gebeurtenissen door aan een bovenliggend component
 </script>
-//geeft gebeurtenissen aan een bovenliggend component
 
 <template>
   <div class="flex items-center gap-3 my-2">
@@ -16,7 +16,7 @@ const emit = defineEmits(['taak-voltooien', 'taak-verwijderen'])
       :checked="taak.voltooid"
       @change="emit('taak-voltooien', taak.id)"
     />
-    //checkt verandering en stuurt het door aan een bovenliggend component
+    <!-- Checkt verandering en stuurt deze door aan een bovenliggend component -->
 
     <span :class="{ 'line-through': taak.voltooid }">
       {{ taak.naam }}
@@ -28,6 +28,6 @@ const emit = defineEmits(['taak-voltooien', 'taak-verwijderen'])
     >
       Verwijderen
     </button>
-    // als je klikt dan verwijderd het de taak
+    <!-- Als je klikt, wordt de taak verwijderd -->
   </div>
 </template>

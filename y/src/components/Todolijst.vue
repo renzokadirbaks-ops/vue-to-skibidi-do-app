@@ -9,13 +9,14 @@ defineProps({
 const emit = defineEmits(['taak-voltooien', 'taak-verwijderen'])
 //geeft gebeurtenissen aan een bovenliggend component
 </script>
+<!-- tekst komt alleen als er geen taken zijn -->
 
 <template>
-  <div>
+  <div> 
     <p v-if="taken.length === 0">
       Nog geen taken toegevoegd.
     </p>
-    // tekst komt alleen als er geen taken zijn
+    
 
     <TodoItem
       v-for="taak in taken"
@@ -24,6 +25,7 @@ const emit = defineEmits(['taak-voltooien', 'taak-verwijderen'])
       @taak-voltooien="emit('taak-voltooien', $event)"
       @taak-verwijderen="emit('taak-verwijderen', $event)"
     />
-    //voor elke taak een nieuwe TodoItem
+  
   </div>
 </template>
+<!--voor elke taak een nieuwe TodoItem-->

@@ -25,10 +25,12 @@ function taakToevoegen() {
       placeholder="Nieuwe taak"
       class="border p-2"
     />
-    //koppelt inputveld aan reactief variabele
+   
 
     <button class="ml-2 bg-blue-500 p-2 text-white">
       Toevoegen
     </button>
   </form>
+
 </template>
+<!--koppelt inputveld aan reactief variabele-->
